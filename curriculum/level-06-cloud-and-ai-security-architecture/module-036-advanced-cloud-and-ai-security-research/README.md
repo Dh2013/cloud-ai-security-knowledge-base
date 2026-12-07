@@ -1,0 +1,21 @@
+# Module 036 — Advanced Cloud & AI Security Research
+
+[Level index](../README.md)
+
+- [0563 — Advanced Cryptography](courses/0563-advanced-cryptography.md)
+- [0564 — Post-Quantum Cryptography](courses/0564-post-quantum-cryptography.md)
+- [0565 — Confidential Computing](courses/0565-confidential-computing.md)
+- [0566 — Trusted Execution Environments](courses/0566-trusted-execution-environments.md)
+- [0567 — Hardware Security Modules](courses/0567-hardware-security-modules.md)
+- [0568 — GPU Hardware Security](courses/0568-gpu-hardware-security.md)
+- [0569 — AI Infrastructure Isolation](courses/0569-ai-infrastructure-isolation.md)
+- [0570 — Formal Verification](courses/0570-formal-verification.md)
+- [0571 — Automated Security Reasoning](courses/0571-automated-security-reasoning.md)
+- [0572 — Privacy-Enhancing Technologies](courses/0572-privacy-enhancing-technologies.md)
+- [0573 — Advanced AI Robustness](courses/0573-advanced-ai-robustness.md)
+- [0574 — AI Alignment & Safety](courses/0574-ai-alignment-and-safety.md)
+- [0575 — AI Interpretability](courses/0575-ai-interpretability.md)
+- [0576 — AI Security Research Methodology](courses/0576-ai-security-research-methodology.md)
+- [0577 — Scientific Paper Analysis](courses/0577-scientific-paper-analysis.md)
+- [0578 — Security Research Reproducibility](courses/0578-security-research-reproducibility.md)
+- [0579 — Open Source Security Research](courses/0579-open-source-security-research.md)

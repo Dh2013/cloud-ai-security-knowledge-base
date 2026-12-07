@@ -1,0 +1,21 @@
+# Module 013 — AWS Security
+
+[Level index](../README.md)
+
+- [0170 — Advanced AWS IAM](courses/0170-advanced-aws-iam.md)
+- [0171 — AWS Organizations](courses/0171-aws-organizations.md)
+- [0172 — AWS Control Tower](courses/0172-aws-control-tower.md)
+- [0173 — AWS Security Hub](courses/0173-aws-security-hub.md)
+- [0174 — Amazon GuardDuty](courses/0174-amazon-guardduty.md)
+- [0175 — Amazon Inspector](courses/0175-amazon-inspector.md)
+- [0176 — Amazon Macie](courses/0176-amazon-macie.md)
+- [0177 — AWS CloudTrail](courses/0177-aws-cloudtrail.md)
+- [0178 — AWS Config](courses/0178-aws-config.md)
+- [0179 — AWS Key Management Service](courses/0179-aws-key-management-service.md)
+- [0180 — AWS Secrets Manager](courses/0180-aws-secrets-manager.md)
+- [0181 — AWS WAF](courses/0181-aws-waf.md)
+- [0182 — AWS Shield](courses/0182-aws-shield.md)
+- [0183 — AWS Network Firewall](courses/0183-aws-network-firewall.md)
+- [0184 — AWS VPC Security](courses/0184-aws-vpc-security.md)
+- [0185 — AWS Incident Response](courses/0185-aws-incident-response.md)
+- [0186 — AWS Security Architecture](courses/0186-aws-security-architecture.md)

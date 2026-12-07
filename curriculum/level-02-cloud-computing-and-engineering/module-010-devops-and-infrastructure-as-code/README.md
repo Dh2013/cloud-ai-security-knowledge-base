@@ -1,0 +1,22 @@
+# Module 010 — DevOps & Infrastructure as Code
+
+[Level index](../README.md)
+
+- [0119 — DevOps Fundamentals](courses/0119-devops-fundamentals.md)
+- [0120 — Docker Fundamentals](courses/0120-docker-fundamentals.md)
+- [0121 — Advanced Docker](courses/0121-advanced-docker.md)
+- [0122 — Docker Compose](courses/0122-docker-compose.md)
+- [0123 — Kubernetes Fundamentals](courses/0123-kubernetes-fundamentals.md)
+- [0124 — Kubernetes Administration](courses/0124-kubernetes-administration.md)
+- [0125 — Helm](courses/0125-helm.md)
+- [0126 — Terraform Fundamentals](courses/0126-terraform-fundamentals.md)
+- [0127 — Advanced Terraform](courses/0127-advanced-terraform.md)
+- [0128 — Ansible](courses/0128-ansible.md)
+- [0129 — Jenkins](courses/0129-jenkins.md)
+- [0130 — GitHub Actions](courses/0130-github-actions.md)
+- [0131 — GitLab CI/CD](courses/0131-gitlab-ci-cd.md)
+- [0132 — Argo CD](courses/0132-argo-cd.md)
+- [0133 — GitOps](courses/0133-gitops.md)
+- [0134 — Prometheus](courses/0134-prometheus.md)
+- [0135 — Grafana](courses/0135-grafana.md)
+- [0136 — OpenTelemetry](courses/0136-opentelemetry.md)

@@ -1,0 +1,20 @@
+# Module 020 — Data Science & Data Engineering
+
+[Level index](../README.md)
+
+- [0276 — NumPy](courses/0276-numpy.md)
+- [0277 — Pandas](courses/0277-pandas.md)
+- [0278 — Matplotlib](courses/0278-matplotlib.md)
+- [0279 — Exploratory Data Analysis](courses/0279-exploratory-data-analysis.md)
+- [0280 — Data Cleaning](courses/0280-data-cleaning.md)
+- [0281 — Feature Engineering](courses/0281-feature-engineering.md)
+- [0282 — Data Pipelines](courses/0282-data-pipelines.md)
+- [0283 — ETL & ELT](courses/0283-etl-and-elt.md)
+- [0284 — Apache Spark](courses/0284-apache-spark.md)
+- [0285 — Apache Kafka](courses/0285-apache-kafka.md)
+- [0286 — Apache Airflow](courses/0286-apache-airflow.md)
+- [0287 — Data Warehousing](courses/0287-data-warehousing.md)
+- [0288 — Data Lake & Lakehouse](courses/0288-data-lake-and-lakehouse.md)
+- [0289 — Data Quality](courses/0289-data-quality.md)
+- [0290 — Data Governance](courses/0290-data-governance.md)
+- [0291 — Data Privacy](courses/0291-data-privacy.md)

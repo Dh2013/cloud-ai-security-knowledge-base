@@ -1,0 +1,21 @@
+# Module 021 — Machine Learning
+
+[Level index](../README.md)
+
+- [0292 — Machine Learning Fundamentals](courses/0292-machine-learning-fundamentals.md)
+- [0293 — Supervised Learning](courses/0293-supervised-learning.md)
+- [0294 — Unsupervised Learning](courses/0294-unsupervised-learning.md)
+- [0295 — Semi-Supervised Learning](courses/0295-semi-supervised-learning.md)
+- [0296 — Linear Regression](courses/0296-linear-regression.md)
+- [0297 — Logistic Regression](courses/0297-logistic-regression.md)
+- [0298 — Decision Trees](courses/0298-decision-trees.md)
+- [0299 — Random Forest](courses/0299-random-forest.md)
+- [0300 — Gradient Boosting](courses/0300-gradient-boosting.md)
+- [0301 — Support Vector Machines](courses/0301-support-vector-machines.md)
+- [0302 — Clustering](courses/0302-clustering.md)
+- [0303 — Anomaly Detection](courses/0303-anomaly-detection.md)
+- [0304 — Feature Selection](courses/0304-feature-selection.md)
+- [0305 — Model Evaluation](courses/0305-model-evaluation.md)
+- [0306 — Hyperparameter Optimization](courses/0306-hyperparameter-optimization.md)
+- [0307 — Explainable AI](courses/0307-explainable-ai.md)
+- [0308 — Scikit-learn](courses/0308-scikit-learn.md)

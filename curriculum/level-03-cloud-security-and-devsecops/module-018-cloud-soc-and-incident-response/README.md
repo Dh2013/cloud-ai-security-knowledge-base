@@ -1,0 +1,20 @@
+# Module 018 — Cloud SOC & Incident Response
+
+[Level index](../README.md)
+
+- [0252 — Security Operations Center](courses/0252-security-operations-center.md)
+- [0253 — SIEM](courses/0253-siem.md)
+- [0254 — SOAR](courses/0254-soar.md)
+- [0255 — Endpoint Detection and Response](courses/0255-endpoint-detection-and-response.md)
+- [0256 — Extended Detection and Response](courses/0256-extended-detection-and-response.md)
+- [0257 — Threat Intelligence](courses/0257-threat-intelligence.md)
+- [0258 — MITRE ATT&CK](courses/0258-mitre-att-and-ck.md)
+- [0259 — Threat Hunting](courses/0259-threat-hunting.md)
+- [0260 — Detection Engineering](courses/0260-detection-engineering.md)
+- [0261 — Sigma Rules](courses/0261-sigma-rules.md)
+- [0262 — YARA Rules](courses/0262-yara-rules.md)
+- [0263 — Cloud Digital Forensics](courses/0263-cloud-digital-forensics.md)
+- [0264 — Incident Response Automation](courses/0264-incident-response-automation.md)
+- [0265 — Cloud Security Monitoring](courses/0265-cloud-security-monitoring.md)
+- [0266 — Cloud Security Assessment](courses/0266-cloud-security-assessment.md)
+- [0267 — Purple Teaming](courses/0267-purple-teaming.md)

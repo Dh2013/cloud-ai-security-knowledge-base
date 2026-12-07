@@ -1,0 +1,20 @@
+# Module 011 — Cloud Security Fundamentals
+
+[Level index](../README.md)
+
+- [0137 — Cloud Security Principles](courses/0137-cloud-security-principles.md)
+- [0138 — Cloud Threat Modeling](courses/0138-cloud-threat-modeling.md)
+- [0139 — Cloud Attack Surface Management](courses/0139-cloud-attack-surface-management.md)
+- [0140 — Cloud Security Architecture](courses/0140-cloud-security-architecture.md)
+- [0141 — Zero Trust Security](courses/0141-zero-trust-security.md)
+- [0142 — Defense in Depth](courses/0142-defense-in-depth.md)
+- [0143 — Cloud Network Security](courses/0143-cloud-network-security.md)
+- [0144 — Cloud Data Security](courses/0144-cloud-data-security.md)
+- [0145 — Cloud Workload Protection](courses/0145-cloud-workload-protection.md)
+- [0146 — Cloud Vulnerability Management](courses/0146-cloud-vulnerability-management.md)
+- [0147 — Cloud Security Posture Management (CSPM)](courses/0147-cloud-security-posture-management-cspm.md)
+- [0148 — Cloud Infrastructure Entitlement Management (CIEM)](courses/0148-cloud-infrastructure-entitlement-management-ciem.md)
+- [0149 — Cloud-Native Application Protection (CNAPP)](courses/0149-cloud-native-application-protection-cnapp.md)
+- [0150 — Cloud Access Security Broker (CASB)](courses/0150-cloud-access-security-broker-casb.md)
+- [0151 — Security Service Edge (SSE)](courses/0151-security-service-edge-sse.md)
+- [0152 — SASE Architecture](courses/0152-sase-architecture.md)

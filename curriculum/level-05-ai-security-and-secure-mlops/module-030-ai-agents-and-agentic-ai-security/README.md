@@ -1,0 +1,23 @@
+# Module 030 — AI Agents & Agentic AI Security
+
+[Level index](../README.md)
+
+- [0447 — Agentic AI Security Fundamentals](courses/0447-agentic-ai-security-fundamentals.md)
+- [0448 — AI Agent Threat Modeling](courses/0448-ai-agent-threat-modeling.md)
+- [0449 — AI Agent Identity Management](courses/0449-ai-agent-identity-management.md)
+- [0450 — Agent Authentication](courses/0450-agent-authentication.md)
+- [0451 — Agent Authorization](courses/0451-agent-authorization.md)
+- [0452 — AI Agent Permission Management](courses/0452-ai-agent-permission-management.md)
+- [0453 — Least Privilege for AI Agents](courses/0453-least-privilege-for-ai-agents.md)
+- [0454 — AI Agent Sandbox Architecture](courses/0454-ai-agent-sandbox-architecture.md)
+- [0455 — AI Agent Memory Security](courses/0455-ai-agent-memory-security.md)
+- [0456 — AI Agent Tool Security](courses/0456-ai-agent-tool-security.md)
+- [0457 — MCP Security](courses/0457-mcp-security.md)
+- [0458 — MCP Server Hardening](courses/0458-mcp-server-hardening.md)
+- [0459 — Agent-to-Agent Security](courses/0459-agent-to-agent-security.md)
+- [0460 — Multi-Agent System Security](courses/0460-multi-agent-system-security.md)
+- [0461 — Autonomous Agent Risk Management](courses/0461-autonomous-agent-risk-management.md)
+- [0462 — Human-in-the-Loop Security](courses/0462-human-in-the-loop-security.md)
+- [0463 — Agent Behavior Monitoring](courses/0463-agent-behavior-monitoring.md)
+- [0464 — Agent Security Evaluation](courses/0464-agent-security-evaluation.md)
+- [0465 — Agentic Zero Trust Architecture](courses/0465-agentic-zero-trust-architecture.md)

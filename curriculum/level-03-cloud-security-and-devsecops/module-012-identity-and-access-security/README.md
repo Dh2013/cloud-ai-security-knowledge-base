@@ -1,0 +1,21 @@
+# Module 012 — Identity & Access Security
+
+[Level index](../README.md)
+
+- [0153 — Advanced Identity and Access Management](courses/0153-advanced-identity-and-access-management.md)
+- [0154 — Role-Based Access Control (RBAC)](courses/0154-role-based-access-control-rbac.md)
+- [0155 — Attribute-Based Access Control (ABAC)](courses/0155-attribute-based-access-control-abac.md)
+- [0156 — Privileged Access Management (PAM)](courses/0156-privileged-access-management-pam.md)
+- [0157 — Identity Governance](courses/0157-identity-governance.md)
+- [0158 — Single Sign-On (SSO)](courses/0158-single-sign-on-sso.md)
+- [0159 — Multi-Factor Authentication](courses/0159-multi-factor-authentication.md)
+- [0160 — OAuth 2.0](courses/0160-oauth-2-0.md)
+- [0161 — OpenID Connect](courses/0161-openid-connect.md)
+- [0162 — SAML](courses/0162-saml.md)
+- [0163 — JWT Security](courses/0163-jwt-security.md)
+- [0164 — Passwordless Authentication](courses/0164-passwordless-authentication.md)
+- [0165 — Workload Identity](courses/0165-workload-identity.md)
+- [0166 — Non-Human Identity Security](courses/0166-non-human-identity-security.md)
+- [0167 — Secrets Management](courses/0167-secrets-management.md)
+- [0168 — HashiCorp Vault](courses/0168-hashicorp-vault.md)
+- [0169 — Zero Trust Identity Architecture](courses/0169-zero-trust-identity-architecture.md)

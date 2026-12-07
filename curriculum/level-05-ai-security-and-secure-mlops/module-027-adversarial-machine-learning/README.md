@@ -1,0 +1,22 @@
+# Module 027 — Adversarial Machine Learning
+
+[Level index](../README.md)
+
+- [0394 — Adversarial Machine Learning Fundamentals](courses/0394-adversarial-machine-learning-fundamentals.md)
+- [0395 — Adversarial Examples](courses/0395-adversarial-examples.md)
+- [0396 — Data Poisoning](courses/0396-data-poisoning.md)
+- [0397 — Model Poisoning](courses/0397-model-poisoning.md)
+- [0398 — Model Evasion Risks](courses/0398-model-evasion-risks.md)
+- [0399 — Model Extraction Risks](courses/0399-model-extraction-risks.md)
+- [0400 — Model Inversion](courses/0400-model-inversion.md)
+- [0401 — Membership Inference](courses/0401-membership-inference.md)
+- [0402 — Backdoor Detection](courses/0402-backdoor-detection.md)
+- [0403 — Adversarial Robustness](courses/0403-adversarial-robustness.md)
+- [0404 — Adversarial Training](courses/0404-adversarial-training.md)
+- [0405 — Robust Model Evaluation](courses/0405-robust-model-evaluation.md)
+- [0406 — Privacy-Preserving Machine Learning](courses/0406-privacy-preserving-machine-learning.md)
+- [0407 — Differential Privacy](courses/0407-differential-privacy.md)
+- [0408 — Federated Learning Security](courses/0408-federated-learning-security.md)
+- [0409 — Secure Multi-Party Computation](courses/0409-secure-multi-party-computation.md)
+- [0410 — Homomorphic Encryption](courses/0410-homomorphic-encryption.md)
+- [0411 — Confidential AI Computing](courses/0411-confidential-ai-computing.md)

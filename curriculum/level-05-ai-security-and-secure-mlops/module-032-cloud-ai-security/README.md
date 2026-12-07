@@ -1,0 +1,21 @@
+# Module 032 — Cloud AI Security
+
+[Level index](../README.md)
+
+- [0488 — AWS AI Security](courses/0488-aws-ai-security.md)
+- [0489 — Amazon Bedrock Security](courses/0489-amazon-bedrock-security.md)
+- [0490 — SageMaker AI Security](courses/0490-sagemaker-ai-security.md)
+- [0491 — Azure AI Security](courses/0491-azure-ai-security.md)
+- [0492 — Microsoft Foundry Security](courses/0492-microsoft-foundry-security.md)
+- [0493 — Microsoft Defender for AI Workloads](courses/0493-microsoft-defender-for-ai-workloads.md)
+- [0494 — Google Cloud AI Security](courses/0494-google-cloud-ai-security.md)
+- [0495 — Vertex AI Security](courses/0495-vertex-ai-security.md)
+- [0496 — AI API Security](courses/0496-ai-api-security.md)
+- [0497 — AI GPU Infrastructure Security](courses/0497-ai-gpu-infrastructure-security.md)
+- [0498 — AI Workload Isolation](courses/0498-ai-workload-isolation.md)
+- [0499 — Secure AI Networking](courses/0499-secure-ai-networking.md)
+- [0500 — AI Security Posture Management](courses/0500-ai-security-posture-management.md)
+- [0501 — Cloud AI Data Protection](courses/0501-cloud-ai-data-protection.md)
+- [0502 — AI Secrets Management](courses/0502-ai-secrets-management.md)
+- [0503 — Confidential AI Infrastructure](courses/0503-confidential-ai-infrastructure.md)
+- [0504 — Multi-Cloud AI Security](courses/0504-multi-cloud-ai-security.md)
