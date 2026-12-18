@@ -10,11 +10,25 @@
 
 ## Learning objectives
 
+
+### Chief architecture extension: CSA-G10 — Architecture runway and enabling capability sequencing
+
+- [ ] Use an architecture runway to sequence necessary enabling capabilities before dependent transformation initiatives, avoiding speculative overbuilding.
+- **Roadmap reference:** CSA-10.01.01 (chief architecture extension to this existing lesson).
+
 ## Definitions and key concepts
 
 ## Examples and diagrams
 
 ## Practical lab (authorized environment only)
+
+
+### Chief architecture practice: CSA-G10
+
+- **Exercise:** Create a fictional roadmap for cloud and AI platform migration; identify shared identity, data, policy and evidence enablers, dependency gates and decisions deliberately deferred.
+- **Acceptance criterion:** Each enabler supports a documented future requirement, has timing, owner and measurable exit criteria; distinguish critical-path prerequisites from optional enhancements.
+- **Evidence to record:** reproducible test or decision matrix, expected/observed outcomes, assumptions and limitations.
+- **Scope:** owned or explicitly authorized lab, synthetic data, no secrets in Git.
 
 ## Exercises and solutions
 
