@@ -8,6 +8,11 @@
 
 ## Learning outcomes
 
+### Intermediate extension: G04 — CSV parsing and schema/error handling
+
+- [ ] Read tabular event data using Python CSV parsing, validate required columns and handle malformed rows safely.
+- **Roadmap reference:** I-02.01.01. (intermediate extension to this existing lesson).
+
 - Define and explain files and JSON in your own words; distinguish it from related concepts.
 - Illustrate files and JSON with a small example and identify its assumptions and limitations.
 - Apply the concept to the module deliverable where relevant; document what is verified and what remains uncertain.
@@ -24,6 +29,13 @@ Draw a simple diagram or write a minimal example. Explain each step without copy
 Identify applicable assets, trust assumptions, failures, controls and evidence. If a concept is purely mathematical, explain its later use instead.
 
 ## Practice and assessment
+
+### Intermediate practice: G04
+
+- **Exercise:** Parse synthetic CSV security events with Python csv.DictReader, reject missing columns, and test malformed rows.
+- **Acceptance criterion:** Test a valid event, a missing field and a malformed row; produce a count of accepted/rejected records.
+- **Evidence to record:** concise explanation, test result, assumptions or limitations.
+- **Scope:** owned or explicitly authorized lab, synthetic/non-sensitive data; no secrets in Git.
 
 Module practical task: Build a typed command-line tool that summarizes synthetic JSON security events.
 

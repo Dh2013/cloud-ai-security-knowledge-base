@@ -10,11 +10,23 @@
 
 ## Learning objectives
 
+### Intermediate extension: G10 — VPC route-table association and route validation
+
+- [ ] Explain subnet-to-route-table association, destination prefixes and next hops. Trace the expected network path separately from security group authorization.
+- **Roadmap reference:** I-03.01.02. (intermediate extension to this existing lesson).
+
 ## Definitions and key concepts
 
 ## Examples and diagrams
 
 ## Practical lab (authorized environment only)
+
+### Intermediate practice: G10
+
+- **Exercise:** Model public/private route-table associations in an isolated AWS or Terraform plan; verify expected traffic paths without deploying chargeable resources.
+- **Acceptance criterion:** Record expected reachability from public/private test subnets and justify the route-table association.
+- **Evidence to record:** concise explanation, test result, assumptions or limitations.
+- **Scope:** owned or explicitly authorized lab, synthetic/non-sensitive data; no secrets in Git.
 
 ## Exercises and solutions
 
