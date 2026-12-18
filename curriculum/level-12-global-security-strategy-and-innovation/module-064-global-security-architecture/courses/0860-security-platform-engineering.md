@@ -10,11 +10,25 @@
 
 ## Learning objectives
 
+
+### Principal extension: PRI-G02 — Platform adoption funnels and friction measurement
+
+- [ ] Define a security platform adoption funnel using a clear eligible population, onboarding stages, active use and control quality.
+- **Roadmap reference:** PRI-02.01.01 (principal extension to this existing lesson).
+
 ## Definitions and key concepts
 
 ## Examples and diagrams
 
 ## Practical lab (authorized environment only)
+
+
+### Principal practice: PRI-G02
+
+- **Exercise:** Generate synthetic events for eligible teams, discovery, onboarding, first successful integration and sustained controlled use. Calculate stage conversion and analyze two simulated causes of friction.
+- **Acceptance criterion:** Report the denominator and time window for every stage, distinguish adoption from verified security outcomes, and propose a testable improvement without claiming real customer adoption.
+- **Evidence to record:** reproducible test or decision matrix, expected/observed outcomes, assumptions and limitations.
+- **Scope:** owned or explicitly authorized lab, synthetic data, no secrets in Git.
 
 ## Exercises and solutions
 
