@@ -10,11 +10,25 @@
 
 ## Learning objectives
 
+
+### Advanced extension: ADV-G10 — Attestation freshness and expected-measurement verification
+
+- [ ] Explain remote attestation freshness, trusted expected measurements and nonce binding.
+- **Roadmap reference:** ADV-10.01.01 (advanced extension to this existing lesson).
+
 ## Definitions and key concepts
 
 ## Examples and diagrams
 
 ## Practical lab (authorized environment only)
+
+
+### Advanced practice: ADV-G10
+
+- **Exercise:** Implement or model a toy verifier with a fresh challenge, expected measurement set and simulated signed evidence.
+- **Acceptance criterion:** Fresh expected evidence passes; replayed challenge or unexpected measurement fails. Document that toy verification is not hardware-backed attestation.
+- **Evidence to record:** reproducible test or decision matrix, expected/observed outcomes, assumptions and limitations.
+- **Scope:** owned or explicitly authorized lab, synthetic data, no secrets in Git.
 
 ## Exercises and solutions
 

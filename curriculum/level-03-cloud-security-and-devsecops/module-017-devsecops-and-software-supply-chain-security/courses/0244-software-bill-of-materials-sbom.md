@@ -10,11 +10,25 @@
 
 ## Learning objectives
 
+
+### Advanced extension: ADV-G04 — VEX: vulnerability exploitability status and evidence
+
+- [ ] Interpret Vulnerability Exploitability eXchange (VEX) statuses separately from raw vulnerability scanner results.
+- **Roadmap reference:** ADV-04.01.01 (advanced extension to this existing lesson).
+
 ## Definitions and key concepts
 
 ## Examples and diagrams
 
 ## Practical lab (authorized environment only)
+
+
+### Advanced practice: ADV-G04
+
+- **Exercise:** Write VEX records for fictional components with affected, not affected, fixed, and under investigation statuses.
+- **Acceptance criterion:** Every not-affected claim has a justification and evidence; records identify the component, vulnerability, status and review date.
+- **Evidence to record:** reproducible test or decision matrix, expected/observed outcomes, assumptions and limitations.
+- **Scope:** owned or explicitly authorized lab, synthetic data, no secrets in Git.
 
 ## Exercises and solutions
 
